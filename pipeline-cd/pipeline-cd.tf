@@ -59,7 +59,7 @@ resource "ibm_cd_tekton_pipeline_trigger" "cd_pipeline_timed_trigger" {
   event_listener      = "cd-listener"
   enabled             = var.trigger_timed_enable
   cron                = var.trigger_timed_cron_schedule
-  timezone            = "UTC"
+  timezone            = var.trigger_timed_timezone
   max_concurrent_runs = var.cd_pipeline_max_concurrent_runs
 }
 

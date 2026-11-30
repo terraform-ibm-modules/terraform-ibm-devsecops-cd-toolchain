@@ -244,6 +244,7 @@ module "devsecops_cd_toolchain" {
   trigger_manual_promotion_name                                          = var.trigger_manual_promotion_name
   trigger_timed_cron_schedule                                            = var.trigger_timed_cron_schedule
   trigger_timed_enable                                                   = var.trigger_timed_enable
+  trigger_timed_timezone                                                 = var.trigger_timed_timezone
   trigger_timed_name                                                     = var.trigger_timed_name
   worker_id                                                              = var.worker_id
   repo_github_app_credential_private_key_crn                             = var.repo_github_app_credential_private_key_crn
